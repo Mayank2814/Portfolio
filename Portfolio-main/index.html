@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Mayank Sagar - Backend Developer and Full-Stack Developer">
+    <title>Mayank Sagar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Background Animation Elements -->
+    <div class="bg-blur blur-1"></div>
+    <div class="bg-blur blur-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">MS_</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content fade-in-up">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="gradient-text">Mayank Sagar</h1>
+                <h2 class="role"><span class="typed-text"></span><span class="cursor">&nbsp;</span></h2>
+                <p class="summary">
+                    I build robust, scalable backend systems and full-stack web applications. Passionate about
+                    problem-solving, DSA, and crafting clean APIs.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+                    <a href="Backend CV.pdf" download class="btn secondary-btn"
+                        style="border-color: var(--accent-magenta); color: var(--accent-magenta)">Download CV <i
+                            class="fas fa-download"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image-container fade-in-up delay-1">
+                <div class="hero-shape"></div>
+                <!-- Profile Image -->
+                <img src="profile.png" alt="Mayank Sagar" class="profile-img">
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <h2 class="section-title reveal-text">About <span class="gradient-text resume-title-underline">Me</span>
+            </h2>
+
+            <div class="about-grid fade-in-up">
+
+                <!-- Left Column -->
+                <div class="about-col-left">
+
+                    <!-- Quick Facts -->
+                    <div class="about-card glass-panel">
+                        <h3 class="about-card-title">Quick Facts</h3>
+                        <ul class="quick-facts-list">
+                            <li>
+                                <div class="fact-icon location-icon">📍</div>
+                                <div class="fact-detail">
+                                    <span class="fact-label">Location</span>
+                                    <span class="fact-value">Phagwara, Punjab, India</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="fact-icon education-icon">🎓</div>
+                                <div class="fact-detail">
+                                    <span class="fact-label">Education</span>
+                                    <span class="fact-value">Pursuing B.Tech in Computer Science</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="fact-icon experience-icon">💼</div>
+                                <div class="fact-detail">
+                                    <span class="fact-label">Experience</span>
+                                    <span class="fact-value">Fresher (Actively Building)</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Hobbies -->
+                    <div class="about-card glass-panel delay-1">
+                        <h3 class="about-card-title">When I'm Not Coding</h3>
+                        <ul class="hobbies-list">
+                            <li>
+                                <div class="hobby-icon">🌐</div>
+                                <span>Surfing Web</span>
+                            </li>
+                            <li>
+                                <div class="hobby-icon">📚</div>
+                                <span>Reading</span>
+                            </li>
+                            <li>
+                                <div class="hobby-icon">🎵</div>
+                                <span>Music</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="about-col-right">
+
+                    <!-- Journey -->
+                    <div class="about-card glass-panel delay-1">
+                        <h3 class="about-card-title gradient-text-blue">My Journey</h3>
+                        <div class="about-text-content">
+                            <p>Hello! I'm <span class="highlight-purple" style="font-weight: 600;">Mayank Sagar</span>,
+                                a passionate backend developer with a deep fascination for building scalable systems and
+                                solving complex algorithmic problems.</p>
+
+                            <p>My journey in tech started with competitive programming and has evolved into a focused
+                                expertise in backend and full-stack development. I specialize in building RESTful APIs,
+                                designing efficient database schemas, and crafting responsive applications using the
+                                MERN stack.</p>
+
+                            <p>What drives me is solving real-world problems through clean, efficient code. I'm an
+                                active competitive programmer with 100+ LeetCode problems solved and maintain ratings on
+                                CodeChef and Codeforces, always pushing my algorithmic thinking further.</p>
+                        </div>
+                    </div>
+
+                    <!-- Approach -->
+                    <div class="about-card glass-panel delay-2">
+                        <h3 class="about-card-title gradient-text-blue">My Approach</h3>
+                        <div class="about-text-content">
+                            <p>I believe in writing clean, maintainable code backed by solid CS fundamentals — OOPs,
+                                DBMS, and Operating Systems. Every API I design and every schema I model aims to be
+                                efficient and extensible. I value collaborative development, continuous learning, and
+                                open-source contribution as the foundations of great software.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title reveal-text">Technical <span class="gradient-text">Arsenal</span></h2>
+            <div class="skills-container stagger-children">
+
+                <div class="skill-category zoom-in">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="tags">
+                        <span class="tag">C++</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP</span>
+                    </div>
+                </div>
+
+                <div class="skill-category zoom-in delay-1">
+                    <h3><i class="fas fa-layer-group"></i> Frameworks & Libraries</h3>
+                    <div class="tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">React.js</span>
+                        <span class="tag">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category zoom-in delay-2">
+                    <h3><i class="fas fa-database"></i> Tools & Databases</h3>
+                    <div class="tags">
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Postman</span>
+                        <span class="tag">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skill-category zoom-in delay-3">
+                    <h3><i class="fas fa-brain"></i> CS Fundamentals</h3>
+                    <div class="tags">
+                        <span class="tag">DSA</span>
+                        <span class="tag">OOPs</span>
+                        <span class="tag">Operating Systems</span>
+                        <span class="tag">DBMS</span>
+                    </div>
+                </div>
+
+                <div class="skill-category zoom-in delay-4">
+                    <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="tags">
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Adaptability</span>
+                        <span class="tag">Communication</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title reveal-text">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card glass-panel fade-in-up">
+                    <div class="project-content">
+                        <span class="project-date">Feb 2026 - Mar 2026</span>
+                        <h3>DanceStudio: Class Management System</h3>
+                        <p class="project-subtitle">Full-Stack MERN Application</p>
+                        <ul class="project-bullets">
+                            <li><strong>Challenge:</strong> Managing class schedules and users securely without an
+                                integrated platform.</li>
+                            <li><strong>Action:</strong> Built a full-stack MERN application with role-based access
+                                control and RESTful APIs for scheduling and user management.</li>
+                            <li><strong>Result:</strong> Delivered an optimized, secure platform with high-performance
+                                MongoDB schemas and streamlined authentication workflows.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+                        </div>
+                        <div style="margin-top: 20px;">
+                            <a href="https://github.com/Mayank2814/DanceStudio.git" target="_blank"
+                                class="btn secondary-btn"
+                                style="padding: 8px 20px; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 8px;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel fade-in-up delay-1">
+                    <div class="project-content">
+                        <span class="project-date">Jul 2025</span>
+                        <h3>e-Vote: Digital Voting System</h3>
+                        <p class="project-subtitle">Secure Web Application</p>
+                        <ul class="project-bullets">
+                            <li><strong>Challenge:</strong> Ensuring security, anonymity, and immutability in online
+                                digital voting.</li>
+                            <li><strong>Action:</strong> Created a secure voting system with role-based access and
+                                implemented hash-chain based immutable vote storage.</li>
+                            <li><strong>Result:</strong> Achieved a reliable, tamper-proof voting system featuring
+                                anonymous token authentication and a responsive real-time verification frontend.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>C++</span>
+                        </div>
+                        <div style="margin-top: 20px;">
+                            <a href="https://github.com/Mayank2814/evote.git" target="_blank" class="btn secondary-btn"
+                                style="padding: 8px 20px; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 8px;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel fade-in-up delay-2">
+                    <div class="project-content">
+                        <span class="project-date">Apr 2025</span>
+                        <h3>Online Medical Appointment System</h3>
+                        <p class="project-subtitle">Frontend Web Application</p>
+                        <ul class="project-bullets">
+                            <li><strong>Challenge:</strong> Inefficient manual booking and lack of virtual consultation
+                                options for patients.</li>
+                            <li><strong>Action:</strong> Developed a frontend hospital management web app focusing on
+                                online bookings and virtual consultations.</li>
+                            <li><strong>Result:</strong> Improved patient accessibility through an optimized,
+                                fast-loading, and fully responsive user interface across all devices.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div style="margin-top: 20px;">
+                            <a href="https://github.com/Mayank2814/Healthcare-Appointment-Scheduling-Portal.git" target="_blank" class="btn secondary-btn"
+                                style="padding: 8px 20px; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 8px;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience & Achievements Section -->
+        <section id="experience" class="section">
+            <h2 class="section-title reveal-text">Experience & <span class="gradient-text">Achievements</span></h2>
+
+            <div class="timeline-container">
+                <!-- Training -->
+                <div class="timeline-item slide-in-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="content-text">
+                            <span class="timeline-date">Jun 2025 - Jul 2025</span>
+                            <h3>Logic Building & Programming Training</h3>
+                            <h4>DSA in C++</h4>
+                            <p>Specialized in Data Structures and Algorithms in C++. Implemented core structures (linked
+                                lists, trees, graphs) and solved complex algorithmic problems including Dynamic
+                                Programming and Graph Traversal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LeetCode -->
+                <div class="timeline-item slide-in-right delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Ongoing</span>
+                        <h3>100+ Problems Solved on LeetCode</h3>
+                        <p>Consistently solving DSA problems across various topics, strengthening algorithmic thinking
+                            and problem-solving skills.</p>
+                    </div>
+                </div>
+
+                <!-- CodeChef/Codeforces -->
+                <div class="timeline-item slide-in-left delay-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="timeline-date">Ongoing</span>
+                        <h3>Competitive Programmer</h3>
+                        <p>Active participant in CodeChef and Codeforces contests, maintaining 1100+ ratings. Earned
+                            4-star rating in C++ and 3-star rating in SQL on HackerRank.</p>
+                    </div>
+                </div>
+
+                <!-- Certifications List -->
+                <div class="certifications mt-8 fade-in-up delay-4">
+                    <h3>Other Certifications</h3>
+                    <ul class="cert-list">
+                        <li>
+                            <i class="fas fa-database"></i> MySQL Intermediate – HackerRank
+                            <span>(Feb 2026)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-laptop"></i> Introduction to Hardware and Operating Systems – Coursera
+                            <span>(Sep 2024)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-paint-brush"></i> Basic CSS – HackerRank
+                            <span>(Aug 2023)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2 class="section-title reveal-text">Academic <span class="gradient-text">Background</span></h2>
+            <div class="education-grid">
+
+                <!-- B.Tech -->
+                <div class="education-card glass-panel flip-in">
+                    <div class="edu-header">
+                        <h3>Lovely Professional University</h3>
+                        <span class="location">Phagwara, Punjab</span>
+                    </div>
+                    <h4 class="degree">B.Tech - Computer Science and Engineering</h4>
+                    <div class="edu-details-row">
+                        <span class="timeline-date">Since Aug 2023</span>
+                    </div>
+                </div>
+
+                <!-- Intermediate -->
+                <div class="education-card glass-panel flip-in delay-2">
+                    <div class="edu-header">
+                        <h3>B.D Public School</h3>
+                        <span class="location">Patna, Bihar</span>
+                    </div>
+                    <h4 class="degree">Intermediate (Class XII)</h4>
+                    <div class="edu-details-row">
+                        <span class="timeline-date">May 2020 - Mar 2022</span>
+                    </div>
+                </div>
+
+                <!-- Matriculation -->
+                <div class="education-card glass-panel flip-in delay-4">
+                    <div class="edu-header">
+                        <h3>St. Joseph Academy</h3>
+                        <span class="location">Teghra, Bihar</span>
+                    </div>
+                    <h4 class="degree">Matriculation (Class X)</h4>
+                    <div class="edu-details-row">
+                        <span class="timeline-date">Mar 2019 - May 2020</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="section">
+            <h2 class="section-title reveal-text">My <span class="gradient-text resume-title-underline">Resume</span>
+            </h2>
+
+            <div class="resume-container fade-in-up">
+
+                <div class="resume-contact-tags stagger-children">
+                    <a href="mailto:mayanksagar6458@gmail.com" class="resume-tag"><i class="fas fa-envelope"></i>
+                        mayanksagar6458@gmail.com</a>
+                    <a href="tel:+919674511422" class="resume-tag"><i class="fas fa-phone-alt"></i> +91-9674511422</a>
+                    <a href="https://www.linkedin.com/in/mayank-sagar1606/" target="_blank" class="resume-tag"><i
+                            class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com/Mayank2814" target="_blank" class="resume-tag"><i
+                            class="fab fa-github"></i> GitHub</a>
+                </div>
+
+                <div class="resume-tabs">
+                    <button class="resume-tab active" data-tab="education">Education</button>
+                    <button class="resume-tab" data-tab="skills">Skills</button>
+                    <button class="resume-tab" data-tab="projects">Projects</button>
+                    <button class="resume-tab" data-tab="extracurricular">Co-curricular activities</button>
+                    <button class="resume-tab" data-tab="certificates">Certificates</button>
+                </div>
+
+                <div class="resume-content-container">
+                    <!-- Education -->
+                    <div class="resume-tab-content active" id="tab-education">
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">DEGREE</span>
+                                    <h3 class="resume-title">Bachelor of Technology - Computer Science and Engineering
+                                    </h3>
+                                    <p class="resume-subtitle">Lovely Professional University, Phagwara, Punjab</p>
+                                </div>
+                                <span class="resume-date">Since Aug 2023</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">INTERMEDIATE</span>
+                                    <h3 class="resume-title">Class XII</h3>
+                                    <p class="resume-subtitle">B.D Public School, Patna, Bihar</p>
+                                </div>
+                                <span class="resume-date">May 2020 - Mar 2022</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">MATRICULATION</span>
+                                    <h3 class="resume-title">Class X</h3>
+                                    <p class="resume-subtitle">St. Joseph Academy, Teghra, Bihar</p>
+                                </div>
+                                <span class="resume-date">Mar 2019 - May 2020</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="resume-tab-content" id="tab-skills">
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <h3 class="resume-title">Languages</h3>
+                                </div>
+                            </div>
+                            <div class="resume-tech-tags">
+                                <span>C++</span><span>Python</span><span>C</span><span>Java</span><span>JavaScript</span><span>PHP</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <h3 class="resume-title">Frameworks & Libraries</h3>
+                                </div>
+                            </div>
+                            <div class="resume-tech-tags">
+                                <span>Node.js</span><span>Express.js</span><span>React.js</span><span>Tailwind
+                                    CSS</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <h3 class="resume-title">Tools & Databases</h3>
+                                </div>
+                            </div>
+                            <div class="resume-tech-tags">
+                                <span>MongoDB</span><span>MySQL</span><span>Postman</span><span>GitHub</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <h3 class="resume-title">CS Fundamentals</h3>
+                                </div>
+                            </div>
+                            <div class="resume-tech-tags">
+                                <span>DSA</span><span>OOPs</span><span>Operating Systems</span><span>DBMS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="resume-tab-content" id="tab-projects">
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">FULL-STACK MERN APP</span>
+                                    <h3 class="resume-title">DanceStudio: Class Management System</h3>
+                                </div>
+                                <span class="resume-date">Feb 2026 - Mar 2026</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li><strong>Challenge:</strong> Managing class schedules and users securely without an
+                                    integrated platform.</li>
+                                <li><strong>Action:</strong> Built a full-stack MERN application with role-based access
+                                    control and RESTful APIs for scheduling and user management.</li>
+                                <li><strong>Result:</strong> Delivered an optimized, secure platform with
+                                    high-performance MongoDB schemas and streamlined authentication workflows.</li>
+                            </ul>
+                            <div class="resume-tech-text"><strong>Tech:</strong> React, NodeJS, Express.js, MongoDB
+                            </div>
+                            <a href="https://github.com/Mayank2814/DanceStudio.git" target="_blank" class="resume-tag"
+                                style="margin-top: 5px; width: max-content;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">SECURE WEB APP</span>
+                                    <h3 class="resume-title">e-Vote: Digital Voting System</h3>
+                                </div>
+                                <span class="resume-date">Jul 2025</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li><strong>Challenge:</strong> Ensuring security, anonymity, and immutability in online
+                                    digital voting.</li>
+                                <li><strong>Action:</strong> Created a secure voting system with role-based access and
+                                    implemented hash-chain based immutable vote storage.</li>
+                                <li><strong>Result:</strong> Achieved a reliable, tamper-proof voting system featuring
+                                    anonymous token authentication and a responsive real-time verification frontend.
+                                </li>
+                            </ul>
+                            <div class="resume-tech-text"><strong>Tech:</strong> HTML, CSS, JavaScript, C++</div>
+                            <a href="https://github.com/Mayank2814/evote.git" target="_blank" class="resume-tag"
+                                style="margin-top: 5px; width: max-content;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">FRONTEND WEB APP</span>
+                                    <h3 class="resume-title">Online Medical Appointment System</h3>
+                                </div>
+                                <span class="resume-date">Apr 2025</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li><strong>Challenge:</strong> Inefficient manual booking and lack of virtual
+                                    consultation options for patients.</li>
+                                <li><strong>Action:</strong> Developed a frontend hospital management web app focusing
+                                    on online bookings and virtual consultations.</li>
+                                <li><strong>Result:</strong> Improved patient accessibility through an optimized,
+                                    fast-loading, and fully responsive user interface across all devices.</li>
+                            </ul>
+                            <div class="resume-tech-text"><strong>Tech:</strong> HTML, CSS, JavaScript</div>
+                            <a href="https://github.com/Mayank2814/Healthcare-Appointment-Scheduling-Portal.git" target="_blank" class="resume-tag"
+                                style="margin-top: 5px; width: max-content;">
+                                <i class="fab fa-github"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Extracurricular -->
+                    <div class="resume-tab-content" id="tab-extracurricular">
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">ROLE</span>
+                                    <h3 class="resume-title">Student Placement Coordinator</h3>
+                                    <p class="resume-subtitle">Lovely Professional University, Phagwara, Punjab</p>
+                                </div>
+                                <span class="resume-date">Ongoing</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li>Serving as a Student Placement Coordinator at LPU, acting as a bridge between
+                                    students and the placement cell.</li>
+                                <li>Assisting in organizing placement drives, coordinating with recruiters, and helping
+                                    peers prepare for interviews and campus opportunities.</li>
+                            </ul>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">TRAINING</span>
+                                    <h3 class="resume-title">Logic Building & Programming</h3>
+                                    <p class="resume-subtitle">DSA in C++</p>
+                                </div>
+                                <span class="resume-date">Jun 2025 - Jul 2025</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li>Specialized in Data Structures and Algorithms in C++.</li>
+                                <li>Implemented core structures (linked lists, trees, graphs) and solved complex
+                                    algorithmic problems including Dynamic Programming and Graph Traversal.</li>
+                            </ul>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">ACHIEVEMENT</span>
+                                    <h3 class="resume-title">100+ LeetCode Problems Solved</h3>
+                                </div>
+                                <span class="resume-date">Ongoing</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li>Solved 100+ problems across various DSA topics on LeetCode, strengthening
+                                    algorithmic thinking.</li>
+                            </ul>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header">
+                                <div>
+                                    <span class="resume-category">ACHIEVEMENT</span>
+                                    <h3 class="resume-title">Competitive Programmer</h3>
+                                    <p class="resume-subtitle">CodeChef & Codeforces</p>
+                                </div>
+                                <span class="resume-date">Ongoing</span>
+                            </div>
+                            <ul class="resume-bullets">
+                                <li>Active participant in CodeChef and Codeforces, maintaining 1100+ ratings.</li>
+                                <li>Earned 4-star rating in C++ and 3-star rating in SQL on HackerRank.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Certificates -->
+                    <div class="resume-tab-content" id="tab-certificates">
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header" style="align-items: center;">
+                                <div>
+                                    <span class="resume-category">CERTIFICATION</span>
+                                    <h3 class="resume-title">MySQL Intermediate</h3>
+                                    <p class="resume-subtitle">HackerRank</p>
+                                </div>
+                                <span class="resume-date">Feb 2026</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header" style="align-items: center;">
+                                <div>
+                                    <span class="resume-category">CERTIFICATION</span>
+                                    <h3 class="resume-title">Introduction to Hardware and Operating Systems</h3>
+                                    <p class="resume-subtitle">Coursera</p>
+                                </div>
+                                <span class="resume-date">Sep 2024</span>
+                            </div>
+                        </div>
+                        <div class="resume-item glass-panel">
+                            <div class="resume-item-header" style="align-items: center;">
+                                <div>
+                                    <span class="resume-category">CERTIFICATION</span>
+                                    <h3 class="resume-title">Basic CSS</h3>
+                                    <p class="resume-subtitle">HackerRank</p>
+                                </div>
+                                <span class="resume-date">Aug 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-download-wrapper">
+                    <a href="Backend CV.pdf" download class="btn primary-btn"><i class="fas fa-file-pdf"></i> Download
+                        Resume</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title reveal-text">Get <span class="gradient-text resume-title-underline">In Touch</span>
+            </h2>
+            <p class="contact-subtitle">Have a question or want to work together? Fill out the form below or reach out
+                directly through my contact information.</p>
+
+            <div class="contact-wrapper fade-in-up">
+
+                <!-- Left Column: Form -->
+                <div class="contact-form-container glass-panel">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="from_name">Name</label>
+                            <input type="text" id="from_name" name="from_name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="reply_to">Email</label>
+                            <input type="email" id="reply_to" name="reply_to" placeholder="your.email@example.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="btn submit-btn">
+                            <span id="btn-text">Send Message</span>
+                            <span id="btn-spinner" style="display:none;"><i class="fas fa-circle-notch fa-spin"></i>
+                                Sending...</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Info -->
+                <div class="contact-info-container glass-panel">
+                    <h3 class="contact-info-title">Contact Information</h3>
+
+                    <ul class="contact-info-list">
+                        <li>
+                            <div class="contact-icon email-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:mayanksagar6458@gmail.com"
+                                    class="contact-value">mayanksagar6458@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="contact-icon phone-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+919674511422" class="contact-value">+91-9674511422</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="contact-icon linkedin-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/mayank-sagar1606/" target="_blank"
+                                    class="contact-value">linkedin.com/in/mayank-sagar1606</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="contact-icon github-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/Mayank2814" target="_blank"
+                                    class="contact-value">github.com/Mayank2814</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="contact-prompt">
+                        <p>Feel free to reach out for collaborations, freelance opportunities, or just to say hi. I'm
+                            always open to discussing new projects and creative ideas!</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="contact-bottom-banner glass-panel fade-in-up delay-1">
+                <p>Looking forward to hearing from you!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mayank Sagar. Built with passion & Code.</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="alert" aria-live="polite">
+        <div class="toast-icon"><i id="toast-icon-i" class="fas fa-check-circle"></i></div>
+        <div class="toast-body">
+            <p id="toast-title" class="toast-title">Success!</p>
+            <p id="toast-msg" class="toast-msg">Message sent successfully.</p>
+        </div>
+        <button class="toast-close" onclick="document.getElementById('toast').classList.remove('show')"
+            aria-label="Close">&times;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
